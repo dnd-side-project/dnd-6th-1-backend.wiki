@@ -1,78 +1,42 @@
-### 🏠 [Home](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki)
+### 🏠 [Home](https://github.com/dnd-side-project/dnd-6th-1-backend/wiki)
 
 
 ### 📔 Projects
-- [디자인]() 🎨
-- [API]() 🔗
+- [디자인](https://www.figma.com/file/FY6xmHrG50lPRgaw88jwWt/DnD_%EC%99%84%EC%84%B1%ED%95%98%EC%A1%B0?node-id=143%3A339) 🎨
+- [API](https://www.notion.so/aaron-lee/API-15659735c0ad4446a03e0f04189beb21) 🔗
 - [유스케이스]() 💡
-- [ERD]() 🧩
-- [Backlog]() 📚
+- [ERD](https://www.notion.so/aaron-lee/DB-b60d570339014268b7ccdbad7df94463) 🧩
+- [Backlog](https://www.notion.so/aaron-lee/da3697d0578b43d0b98649ce34450639) 📚
 - [Architecture](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Architecture) 🏛
 
 ### 🤝 Rules
 - [그라운드 룰]() ⛳️
-- [컨벤션]() 📐
+- [컨벤션](https://www.notion.so/aaron-lee/Swift-Convention-747220c69fee4c10be0e5df6b55ad197) 📐
 - [개발 문화]() 🗣
-- [테스트]()🧑‍🔬
 
 ### 🤯 Trouble Shootings
 - etc
 
 ### ✏️ Tech Posts
-- etc
+- [FSCalender](https://snowee.tistory.com/30)
 
 ### 👨‍👩‍👧‍👧 Meetings
-- etc
+- [3주차 스프린트](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
+- [4주차 스프린트](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
+- [5주차 스프린트](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 
 ### 💬 Reviews
 - etc
 
 ### 🏃🏻‍♂️ Scrums
 <details>
-<summary>1 주차</summary>
-<div markdown="1">
-
-- [1일차]()<br>
-- [2일차]()<br>
-- [3일차]()<br>
-- [4일차]()<br>
-- [5일차]()<br>
-</div>
-</details>
-
-<details>
-<summary>2 주차</summary>
-<div markdown="1">
-
-- [1일차]()<br>
-- [2일차]()<br>
-- [3일차]()<br>
-- [4일차]()<br>
-- [5일차]()<br>
-</div>
-</details>
-
-<details>
-<summary>3 주차</summary>
-<div markdown="1">
-
-- [1일차]()<br>
-- [2일차]()<br>
-- [3일차]()<br>
-- [4일차]()<br>
-- [5일차]()<br>
-</div>
-</details>
-
-<details>
 <summary>4 주차</summary>
 <div markdown="1">
 
-- [1일차]()<br>
-- [2일차]()<br>
-- [3일차]()<br>
-- [4일차]()<br>
-- [5일차]()<br>
+- [화요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Tue)<br>
+- [수요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Wed)<br>
+- [목요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Thu)<br>
+- [금요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Fri)<br>
 </div>
 </details>
 
@@ -80,10 +44,42 @@
 <summary>5 주차</summary>
 <div markdown="1">
 
-- [1일차]()<br>
-- [2일차]()<br>
-- [3일차]()<br>
-- [4일차]()<br>
-- [5일차]()<br>
+- [화요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week5_Tue)<br>
+- [수요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week5_Wed)<br>
+- [목요일]()<br>
+- [금요일]()<br>
+</div>
+</details>
+
+<details>
+<summary>6 주차</summary>
+<div markdown="1">
+
+- [화요일]()<br>
+- [수요일]()<br>
+- [목요일]()<br>
+- [금요일]()<br>
+</div>
+</details>
+
+<details>
+<summary>7 주차</summary>
+<div markdown="1">
+
+- [화요일]()<br>
+- [수요일]()<br>
+- [목요일]()<br>
+- [금요일]()<br>
+</div>
+</details>
+
+<details>
+<summary>8 주차</summary>
+<div markdown="1">
+
+- [화요일]()<br>
+- [수요일]()<br>
+- [목요일]()<br>
+- [금요일]()<br>
 </div>
 </details>
