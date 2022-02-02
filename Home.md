@@ -1,8 +1,8 @@
-# 공백기(가제)
+# ITZZA (잊자)
 
 (앱 아이콘)
 
-> 완성하조의 Wiki입니다 🤓 <br>
+> ITZZA의 Wiki입니다 🤓 <br>
 > 개발기간: 2022.01 ~ ing
 
 # 👨‍👩‍👧‍👧 완성하조 팀원 소개
@@ -15,14 +15,18 @@
 
 👩‍🎨 디자인팀
 
-| [손지영]() | [홍수희]() |
+| [손지영 ✍️]() | [홍수희 ✍️]() |
 | ------------------- | ------------------- |
+| <img src="https://user-images.githubusercontent.com/44153216/150813518-21abd3cd-83d0-4ddc-b66a-a672fbd0e15e.png" width="100"> | <img src="https://user-images.githubusercontent.com/44153216/150812795-a8c7b3d6-d230-46d1-95d1-19d3f2d5bf9d.png" width="100"> |
 
 <br>
 
 ### 🗓 데일리 캘린더
 |Week|월|화|수|목|금|
 |---|---|---|---|---|---|
-1|[01/10]()|[01/11]()|[01/12]()|[01/13]()|[01/14]()|
-
+4|[01/24](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)|[01/25](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Tue)|[01/26](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Wed)|[01/27](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Thu)|[01/28](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Fri)|
+5|[01/31](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)|[02/01](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week5_Tue)|[02/02](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week5_Wed)|[02/03]()|[02/04]()|
+6|[02/07]()|[02/08]()|[02/09]()|[02/10]()|[02/11]()|
+7|[02/14]()|[02/15]()|[02/16]()|[02/17]()|[02/18]()|
+8|[02/21]()|[02/22]()|[02/23]()|[02/24]()|[02/25]()|
 
